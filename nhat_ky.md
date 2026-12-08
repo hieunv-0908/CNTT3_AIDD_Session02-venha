@@ -7,6 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | `a8b96e0` | Auto | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm `filterByStatus` trong `src/filters.js`; 3 test phần A qua (`tests 14, pass 7, fail 7`); thử `' Done '` ra `['T3']`, `undefined`/`null`/`123` trả mảng mới 6 việc, `done: 'false'` và `done: 1` được tính là chưa xong. |
 | 2 | B | `935fb55` | Auto | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ thêm `formatLocalDate` và thân hàm `countOverdueByAssignee` trong `src/report.js`; 2 test phần B qua (`tests 14, pass 9, fail 5`); thử `new Date(2026, 11, 8, 0, 30)` ở nhiều múi giờ (`UTC`, `America/New_York`) đều ra `{ Nam: 2, Linh: 1, 'Chưa giao': 1 }`, `now` sai ném `Thời điểm không hợp lệ`. |
 | 3 | C | `1aab536` | Auto | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ thêm thân hàm `renameTask` trong `src/tasks.js`; 3 test phần C qua (`tests 14, pass 12, fail 2`); thử `'   '`, `null`, `123` ném `Tiêu đề phải là chuỗi khác rỗng`, chuỗi 61 ký tự ném `Tiêu đề tối đa 60 ký tự`, 60 ký tự có khoảng trắng hai đầu giữ đúng tên đã cắt khoảng trắng, mảng gốc không đổi. |
+| - | D | `9b8563c` | Không dùng agent | `src/tabs.js` (tự viết) | tests 14, pass 14, fail 0 | Giữ | Tự cài đặt `renderTabs` trong `src/tabs.js`; toàn bộ 14/14 test qua (`tests 14, pass 14, fail 0`); thử `'ACTIVE'`, `'  dOnE  '`, `undefined`, `123`, dữ liệu `done: 'false'` và `[]` đều ra đúng định dạng. |
 
 ## Yêu cầu đã gửi
 
